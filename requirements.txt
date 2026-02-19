@@ -1,0 +1,10 @@
+llama-cpp-python
+faiss-cpu
+fastapi
+uvicorn
+pypdf
+numpy
+tiktoken
+python-multipart
+chromadb
+qdrant-client

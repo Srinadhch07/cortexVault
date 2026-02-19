@@ -1,0 +1,214 @@
+Who is mrts?
+Response body
+Download
+{
+  "answer": "Based on the provided context, mrts is an AIML (Artificial Intelligence Markup Language) developer. They specialize in technologies such as FastAPI, MongoDB, Qdrant, and llama.cpp. Their favorite large language model is Qwen2.5-3B-Instruct, and they deploy their AI SaaS products on the Render platform. mrts uses Sentence Transformers for their embedding strategy and has a goal of building scalable AI SaaS products. They are based in India."
+}
+What is mrts’s role?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, mrts's role is that of an AIML Developer."
+}
+What is mrts’s primary stack?
+	
+Response body
+Download
+{
+  "answer": "mrts's primary stack includes FastAPI, MongoDB, Qdrant, and llama.cpp."
+}
+Which vector database does mrts use?
+	
+Response body
+Download
+{
+  "answer": "According to the context provided, mrts uses Qdrant as the vector database."
+}
+What is his favorite LLM?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, mrts's favorite LLM is Qwen2.5-3B-Instruct."
+}
+Where is the system deployed?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, the system is deployed on the platform Render."
+}
+What is his goal?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, mrts's goal is to \"Build scalable AI SaaS products\"."
+}
+What backend technologies does he prefer?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, mrts prefers the following backend technologies:\n\n- FastAPI\n- MongoDB\n- Qdrant\n- llama.cpp"
+}
+Which LLM model does he like most?
+	
+Response body
+Download
+{
+  "answer": "Based on the context provided, mrts likes the Qwen2.5-3B-Instruct LLM model most."
+}
+What infrastructure platform is used for deployment?
+	
+Response body
+Download
+{
+  "answer": "According to the context provided, the deployment platform used is Render."
+}
+What programming language does mrts hate?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, there is no information about mrts' programming language preferences or dislikes. The context mentions mrts' roles, primary stack, favorite LLM, deployment platform, vector database, embedding strategy, and goal. However, it does not provide any details about mrts' programming language preferences. Therefore, we cannot determine what programming language mrts hates based on the given information."
+}
+What is his date of birth?
+	
+Response body
+Download
+{
+  "answer": "I'm sorry, but the provided personal profile does not contain any information about the date of birth. The profile includes details about the individual's name, role, primary stack, favorite LLM, deployment platform, vector database, embedding strategy, and goals, but it does not include any personal information such as the date of birth."
+}
+What company does he work for?
+	
+Response body
+Download
+{
+  "answer": "Based on the information provided in the context, there is no mention of a specific company that Mrts works for. The context describes Mrts as an AIML Developer with a focus on building scalable AI SaaS products, but it does not specify a company name. Therefore, we cannot determine which company Mrts works for from the given information."
+}
+What embedding model is used in the system?
+	
+Response body
+Download
+{
+  "answer": "The embedding model used in the system is BGE-small-en."
+}
+What is the configured chunk size?
+	
+Response body
+Download
+{
+  "answer": "The configured chunk size is 512."
+}
+What is the chunk overlap value?
+	
+Response body
+Download
+{
+  "answer": "The chunk overlap value is 50."
+}
+What is the top_k retrieval value?
+	
+Response body
+Download
+{
+  "answer": "The top_k retrieval value in this system design is 5."
+}
+What is the name of the Qdrant collection?
+	
+Response body
+Download
+{
+  "answer": "The name of the Qdrant collection is `mrts_knowledgebase`."
+}
+Which runtime is used for LLM inference?
+	
+Response body
+Download
+{
+  "answer": "According to the context provided, the LLM runtime used for inference is llama.cpp."
+}
+Where is the system deployed?
+	
+Response body
+Download
+{
+  "answer": "The system is deployed on the Render platform."
+}
+How many documents are retrieved per query?
+	
+Response body
+Download
+{
+  "answer": "According to the RAG System Design Documentation, the system retrieves 5 documents per query. This is specified under the \"Top K Retrieval\" parameter, which is set to 5."
+}
+What embedding strategy is used in mrts_profile.pdf?
+	
+Response body
+Download
+{
+  "answer": "Based on the information provided in the context, the embedding strategy used in mrts_profile.pdf is Sentence Transformers."
+}
+What embedding model is used in rag_system_design.pdf?
+Response body
+Download
+{
+  "answer": "According to the provided context, the embedding model used in the RAG system design is BGE-small-en."
+}
+Are the embedding configurations consistent across documents?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, the embedding configurations are not explicitly stated to be consistent across all documents. The context provides details about the RAG system design, embedding model, chunk size, and other system configurations, but it does not mention consistency across different documents or systems.\n\nThe \"Occasional hallucination when context is weak\" issue mentioned in the \"own Issue\" section of the personal profile for mrts is specific to the embedding strategy used in the RAG system and does not indicate consistency across different documents or systems.\n\nTherefore, based on the provided information, we cannot conclude that the embedding configurations are consistent across documents."
+}
+Compare the deployment information across both PDFs.
+	
+Response body
+Download
+{
+  "answer": "To compare the deployment information across the two provided PDFs, we need to identify and extract the relevant deployment details from each. However, since the context provided contains information from two separate PDFs, I'll assume the first PDF contains the RAG system design documentation and the second PDF contains the personal profile of mrts.\n\n### RAG System Design Documentation\n**Deployment: Render**\n\n### Personal Profile - mrts\n**Deployment Platform: Render**\n\n### Comparison\n- **Deployment Platform:** Both documents mention \"Render\" as the deployment platform. This indicates that the RAG system and the AIML developer's profile are both deployed on the Render platform.\n- **Other Details:** The RAG system design documentation provides more specific information about the architecture, embedding model, chunk size, chunk overlap, top k retrieval, vector database, and LLM runtime. The personal profile provides details about the developer's role, primary stack, favorite LLM, and goal.\n\n### Summary\nThe deployment information is consistent across"
+}
+Summarize the entire AI system from profile and design documents.
+	
+Response body
+Download
+{
+  "answer": "Based on the provided profile and design documentation, the AI system described is a Retrieval-Augmented Generation (RAG) system designed for generating content using AI. Here's a summary of the key components and their roles:\n\n1. **Profile Overview**:\n   - **Name**: mrts\n   - **Role**: AIML Developer\n   - **Primary Stack**: FastAPI, MongoDB, Qdrant, llama.cpp\n   - **Favorite LLM**: Qwen2.5-3B-Instruct\n   - **Deployment Platform**: Render\n   - **Vector Database**: Qdrant\n   - **Embedding Strategy**: Sentence Transformers\n   - **Goal**: Build scalable AI SaaS products\n   - **Location**: India\n\n2. **RAG System Design Documentation**:\n   - **Architecture**: Retrieval-Augmented Generation (RAG)\n   - **Embedding Model**: BGE-small-en\n   - **Chunk Size**: 512\n   -"
+}
+What technologies power both the infrastructure and retrieval pipeline?
+	
+Response body
+Download
+{
+  "answer": "To answer the question of what technologies power both the infrastructure and retrieval pipeline, let's break down the relevant information from the provided context:\n\n1. **Infrastructure Technologies:**\n   - **Deployment:** The system is deployed on the Render platform.\n   - **Vector Database:** Qdrant is used as the vector database.\n   - **Embedding Model:** BGE-small-en is used for embedding.\n   - **LLM Runtime:** llama.cpp is used for the LLM runtime.\n\n2. **Retrieval Pipeline Technologies:**\n   - **Chunk Size:** 512 tokens per chunk.\n   - **Chunk Overlap:** 50 tokens between chunks.\n   - **Top K Retrieval:** 5 top-k retrieval results are used.\n   - **Vector Database:** Qdrant is used for both infrastructure and retrieval pipeline.\n\nGiven these points, the technologies that power both the infrastructure and the retrieval pipeline are:\n\n- **Qdrant:** Used as both the vector database for"
+}
+is FAISS used in this system?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, FAISS is not used in this system. The system uses Qdrant as the vector database, not FAISS. FAISS (Flann-based Accelerated Indexing System) is another popular vector database and indexing library, but it is not mentioned in the given context."
+}
+is OpenAI API used for inference?
+	
+Response body
+Download
+{
+  "answer": "Based on the provided context, there is no mention of OpenAI API being used for inference. The context describes a personal profile and RAG system design documentation that use different technologies and services such as FastAPI, MongoDB, Qdrant, and llama.cpp. There is no indication of OpenAI API being involved in any of these systems or projects."
+}
+What is the chunk size and embedding model combined?
+	
+Response body
+Download
+{
+  "answer": "The chunk size is 512, and the embedding model used is BGE-small-en."
+}
+Does the system use Sentence Transformers or BGE-small-en?
+Response body
+Download
+{
+  "answer": "Based on the provided context, the system uses BGE-small-en as the embedding model, not Sentence Transformers."
+}
